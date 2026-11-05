@@ -2,5 +2,9 @@
   "tr-journal": {
     "version": "2.0.0",
     "released": "2026-11-05"
+  },
+  "tr-mail": {
+    "version": "2.0.0",
+    "released": "2026-11-05"
   }
 }
