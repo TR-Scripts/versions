@@ -22,5 +22,9 @@
   "tr-fish-filet": {
     "version": "2.0.0",
     "released": "2026-12-03"
+  },
+  "tr-deliveries": {
+    "version": "1.0.0",
+    "released": "2026-12-03"
   }
 }
