@@ -1,6 +1,6 @@
 {
   "tr-crafting": {
-    "version":"1.0.0",
+    "version": "1.0.0",
     "released": "2026-11-05"
   },
   "tr-journal": {
@@ -18,5 +18,9 @@
   "tr-jobs": {
     "version": "1.1.0",
     "released": "2026-11-05"
+  },
+  "tr-fish-filet": {
+    "version": "2.0.0",
+    "released": "2026-12-03"
   }
 }
