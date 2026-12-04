@@ -26,5 +26,9 @@
   "tr-deliveries": {
     "version": "1.1.0",
     "released": "2026-12-04"
+  },
+  "tr-business": {
+    "version": "1.1.2",
+    "released": "2026-12-04"
   }
 }
