@@ -42,5 +42,9 @@
   "tr-marketplace": {
     "version": "1.0.0",
     "released": "2026-12-08"
+  },
+  "tr-wild-horses": {
+    "version": "2.0.0",
+    "released": "2026-12-09"
   }
 }
