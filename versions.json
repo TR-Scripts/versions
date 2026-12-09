@@ -46,5 +46,9 @@
   "tr-wild-horses": {
     "version": "2.0.0",
     "released": "2026-12-09"
+  },
+  "tr-trains": {
+    "version": "1.0.0",
+    "released": "2026-12-09"
   }
 }
